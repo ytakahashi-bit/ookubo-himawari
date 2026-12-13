@@ -53,7 +53,7 @@
       "@id": "https://ytakahashi-bit.github.io/ookubo-himawari/#place",
       "name": "大久保のひまわり畑",
       "alternateName": ["大久保のひまわり", "晩秋に咲くひまわり", "川辺町大久保地区のひまわり畑"],
-      "description": "鹿児島県南九州市川辺町の大久保集落で、自治会が休耕田1.1ヘクタールに約15万本のひまわりを育て、晩秋（例年10月下旬〜11月中旬）に咲かせる。2026年で15年目、1シーズンの来場者は1万3千人超。入場無料、1人5本までお持ち帰り可。",
+      "description": "鹿児島県南九州市川辺町の大久保集落で、自治会が休耕田1.1ヘクタールに約15万本のひまわりを育て、晩秋（例年10月下旬〜11月中旬）に咲かせる。2026年で15年目、1シーズンの来場者は1万3千人超。集落は日本初の電子顕微鏡を完成させた医学博士・東昇（1912-1982）の生まれ故郷で、2025年に自治会が顕彰碑を建立。入場無料、1人5本までお持ち帰り可。",
       "url": "https://ytakahashi-bit.github.io/ookubo-himawari/",
       "image": ["https://ytakahashi-bit.github.io/ookubo-himawari/img/ookubo-himawari-sunset.jpg", "https://ytakahashi-bit.github.io/ookubo-himawari/img/ookubo-himawari-blue-sky.jpg", "https://ytakahashi-bit.github.io/ookubo-himawari/img/ookubo-himawari-mountain.jpg"],
       "telephone": "+81-90-5489-8690",
@@ -94,6 +94,7 @@
         {"@type": "Question", "name": "場所はどこですか？", "acceptedAnswer": {"@type": "Answer", "text": "鹿児島県南九州市川辺町本別府の大久保集落です。Googleマップで「大久保のひまわり畑」と検索すると経路が出ます。"}},
         {"@type": "Question", "name": "駐車場はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。ただし台数に限りがあり、土日は大変混み合うため平日の来場がおすすめです。路上駐車は厳禁です。"}},
         {"@type": "Question", "name": "車いすやベビーカーでも見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "畑沿いに舗装された道があり、車いすの方も来場しています。畑の中の小道は土の道です。"}},
+        {"@type": "Question", "name": "大久保にゆかりのある人はいますか？", "acceptedAnswer": {"@type": "Answer", "text": "日本で初めて電子顕微鏡を完成させた医学博士・東昇（1912〜1982年）が大久保の生まれです。2025年に自治会が顕彰碑を建てました。"}},
         {"@type": "Question", "name": "なぜ秋にひまわりが咲くのですか？", "acceptedAnswer": {"@type": "Answer", "text": "8月末から何回かに分けて種をまき、晩秋に咲くように育てているためです。時期をずらしてまくので長い期間楽しめます。"}}
       ]
     }
@@ -149,6 +150,9 @@ figure{margin:0}
 .tilt-r{transform:rotate(1deg)}
 @media (max-width:720px){.side,.side.rev{grid-template-columns:1fr}.tilt-l,.tilt-r{transform:none}}
 
+.hakase{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);padding:20px 24px 8px;margin:18px 0 20px}
+.hakase h3{margin:0 0 10px;font-family:"Klee One",serif;font-weight:600;font-size:21px;color:var(--green)}
+.hakase .note{font-size:13px;color:var(--muted)}
 .who{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:center;margin-top:26px}
 .who.rev{grid-template-columns:1fr 260px}
 .who.rev figure{order:2}
@@ -195,7 +199,7 @@ footer{margin-top:60px;background:var(--green);color:#dfe6d8;font-size:13px;padd
 
 <div class="bar"><div class="page">
   <span>鹿児島県南九州市川辺町 大久保自治会</span>
-  <span><a href="#bloom">咲き具合</a>　<a href="#who">楽しみ方</a>　<a href="#access">行き方</a>　<a href="#faq">Q&amp;A</a>　<a href="#contact">問い合わせ</a></span>
+  <span><a href="#bloom">咲き具合</a>　<a href="#who">楽しみ方</a>　<a href="#history">大久保の話</a>　<a href="#access">行き方</a>　<a href="#faq">Q&amp;A</a>　<a href="#contact">問い合わせ</a></span>
 </div></div>
 
 <div class="cover">
@@ -225,6 +229,22 @@ footer{margin-top:60px;background:var(--green);color:#dfe6d8;font-size:13px;padd
       </div>
       <figure class="ph tilt-r"><img src="img/ookubo-jichikai-members.jpg" alt="ひまわり畑の前に並ぶ大久保集落のみんな" loading="lazy" width="1600" height="1200"><figcaption>畑を世話している集落のみんなです</figcaption></figure>
     </div>
+  </section>
+
+  <section id="history">
+    <h2>川辺町と大久保の話</h2>
+    <p>大久保がある川辺町（かわなべちょう）は、清水川沿いの岩壁に平安時代の終わりから明治にかけて仏さまや梵字が刻まれた「清水磨崖仏」が残る、古いまちです。仏壇づくりも盛んで、「川辺仏壇」は今も地域の手仕事として受け継がれています。明治22年（1889年）に本別府村などが合わさって川辺村となり、大正12年（1923年）に川辺町に。平成19年（2007年）に知覧町・頴娃町と一緒になって、いまの南九州市になりました。</p>
+
+    <div class="hakase">
+      <h3>大久保生まれの医学博士、東 昇（ひがし のぼる）先生</h3>
+      <p>大久保の公民館には、ずっと一枚の顔写真が飾られていました。集落の者も長いあいだ「どなただろう」と思っていたのですが、調べてみると、この集落から出た世界的な学者だと分かりました。</p>
+      <p>東昇先生は大正元年（1912年）、本別府の農家に生まれました。旧制第七高等学校から京都帝国大学医学部に進み、ウイルスの研究に取り組みます。昭和16年（1941年）には、<b>日本で初めての電子顕微鏡</b>を完成させました。そのための費用は、川辺に住むお母さんが先祖からの土地を売って工面したと伝えられています。</p>
+      <p>その後は京都大学ウイルス研究所の所長、日本ウイルス学会の会長などを務め、紫綬褒章も受けられました。</p>
+      <p>令和7年（2025年）7月21日、大久保自治会で先生の顕彰碑を建て、除幕式を行いました。お孫さんやひ孫さん、市長さん、顕微鏡学会の方も来てくださいました。そして同じ年の11月、ひまわり畑の前で歌ってくださったシンガーソングライターのちひろさんは、東先生のお孫さんです。「祖父 東昇の故郷で」と題して歌ってくださいました。</p>
+      <p class="note">参考：<a href="https://news.yahoo.co.jp/articles/7a3dae3c9fadadbfd6bb24a9d60682cd3252363d" target="_blank" rel="noopener">読売新聞オンライン</a>・<a href="https://news.yahoo.co.jp/articles/ed3d801cb9f27882551d92613075e4efe16eb8aa" target="_blank" rel="noopener">KYT鹿児島読売テレビ</a>の報道</p>
+    </div>
+
+    <p>ひまわり畑の近くでは、大久保中学校の卒業生のみなさんからの寄付で、平成24年から桜の木も植えてきました。2026年の春には初めての桜まつりを開いています。春は桜、秋はひまわり。季節を変えて、また来てください。</p>
   </section>
 
   <section id="summary">
@@ -319,7 +339,7 @@ footer{margin-top:60px;background:var(--green);color:#dfe6d8;font-size:13px;padd
     <h2>咲くまでの1年</h2>
     <ol class="year">
       <li><span class="when">夏</span>　トラクターで田んぼを耕して、種をまく畝を作ります。</li>
-      <li><span class="when">8月の終わりから</span>　みんなで種まき。一度にまかず、何回かに分けてまくので、長いあいだ咲いてくれます。</li>
+      <li><span class="when">8月の最終日曜日から</span>　みんなで種まき。一度にまかず、4回に分けてまくので、長いあいだ咲いてくれます。</li>
       <li><span class="when">9月〜10月</span>　畝の間の草を1列ずつ刈り払い機で刈ります。虫の薬もまきます。いちばん汗をかく時期です。</li>
       <li><span class="when">10月の終わり〜11月の半ば</span>　ようやく花が咲いて、テントを立ててお客さんを待ちます。</li>
     </ol>
@@ -334,7 +354,7 @@ footer{margin-top:60px;background:var(--green);color:#dfe6d8;font-size:13px;padd
     <h2>これまでの催し</h2>
     <div class="side">
       <div>
-        <p>2025年11月には、ひまわり畑の前に舞台を作って、シンガーソングライターのちひろさんにミニコンサートをしていただきました。</p>
+        <p>2025年11月には、ひまわり畑の前に舞台を作って、シンガーソングライターのちひろさんにミニコンサートをしていただきました。ちひろさんは、大久保生まれの医学博士・東昇先生のお孫さんです。</p>
         <p>2026年は15年目の記念に、咲く前の畑の草刈りを集落の外の方と一緒にやる会を開きました。参加してくださった方には新米の天狗米をお渡ししました。</p>
         <p>次の催しが決まったら、このページでお知らせします。</p>
         <p><b>募金のお願い</b><br>種や肥料、草刈りの燃料代などは、会場の募金箱に入れていただいたお金で助かっています。無理のない範囲でご協力いただけるとありがたいです。</p>
@@ -379,6 +399,7 @@ footer{margin-top:60px;background:var(--green);color:#dfe6d8;font-size:13px;padd
       <dt>駐車場はありますか？</dt><dd>あります。ただ台数が少なく、土日はかなり混みます。平日がおすすめです。道ばたには止めないでください。</dd>
       <dt>車いすやベビーカーでも見られますか？</dt><dd>畑沿いは舗装道なので、車いすで来られる方もいます。畑の中の小道は土です。</dd>
       <dt>なぜ秋にひまわりが咲くのですか？</dt><dd>8月の終わりから何回かに分けて種をまいて、秋に咲くようにしているからです。</dd>
+      <dt>大久保にゆかりのある人はいますか？</dt><dd>日本で初めて電子顕微鏡を完成させた医学博士・東昇先生（1912〜1982年）が大久保の生まれです。2025年に自治会で顕彰碑を建てました。</dd>
       <dt>雨の日でも見られますか？</dt><dd>見られますが、畑の中はぬかるみます。</dd>
     </dl>
   </section>
