@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://ytakahashi-bit.github.io/ookubo-himawari/sitemap.xml
+Sitemap: https://himawari-okubo.com/sitemap.xml
